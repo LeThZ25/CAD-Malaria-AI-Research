@@ -1,0 +1,17 @@
+# Generated and environment-specific experiment outputs.
+artifacts/
+samples/
+Fig*.png
+*.docx
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Keep notebook sources, historical figures, sample images and original
+# checkpoints available to the group as research inputs.
