@@ -3,6 +3,8 @@ artifacts/
 samples/
 Fig*.png
 *.docx
+*.jpg
+tests/
 __pycache__/
 .pytest_cache/
 *.py[cod]
