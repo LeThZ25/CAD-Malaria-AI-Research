@@ -187,12 +187,6 @@ Nếu chưa huấn luyện đủ bốn mô hình, `summary.json` ghi
 `complete: false` và tên checkpoint còn thiếu. **Không tự gán số cũ
 vào báo cáo hoặc biểu đồ mới.**
 
-Accuracy **91,90%** Custom CNN và **95,14%** MobileNetV2 là
-**kết quả lịch sử** được báo cáo trong `Group_4.ipynb`, được tạo với
-quy trình chia dữ liệu khác. Các hình `Fig4_Learning_Curves.png`,
-`Fig5_Confusion_Matrices.png`, `Fig6_ROC_Curves.png` ở root cũng là
-minh họa lịch sử. Chưa thể so sánh các số đó trực tiếp với pipeline mới.
-
 Lần đánh giá được lưu trong `artifacts/evaluation/summary.json` hiện tại
 ghi nhận **4.135 ảnh test** chung. Custom CNN đạt Accuracy **96,59%**,
 Recall **95,74%**, F1 **96,56%**. MobileNetV2 đạt Accuracy **95,70%**,
