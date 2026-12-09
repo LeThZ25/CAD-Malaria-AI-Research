@@ -260,8 +260,7 @@ Các bài kiểm thử TensorFlow được bỏ qua nếu môi trường chưa c
 
 | Thành phần | Ý nghĩa |
 | --- | --- |
-| `Group_4.ipynb` | Notebook chính huấn luyện và đánh giá trên Google Colab |
-| `Group_4_Original.ipynb` | Bản notebook lịch sử của nhóm |
+| `CAD_Malaria.ipynb` | Notebook chính huấn luyện và đánh giá trên Google Colab |
 | `prepare_data.py`, `data_loader.py` | Chuẩn bị và kiểm tra split |
 | `audit_cached_data.py` | Kiểm kê cache dataset không cần TensorFlow |
 | `train_models.py`, `custom_cnn_model.py` | Huấn luyện DL |
